@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 1. Background color resource -->
+    <item android:drawable="@color/splash_bg" />
+
+    <!-- 2. Logo centered and filling horizontal width to touch edges -->
+    <item>
+        <bitmap
+            android:src="@drawable/splashscreen"
+            android:gravity="center|fill_horizontal"
+            android:tileMode="disabled" />
+    </item>
+</layer-list>
